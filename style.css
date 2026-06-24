@@ -1,0 +1,85 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eee;
+}
+
+h1{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 700;
+    padding-top: 50px;
+}
+
+form{
+    text-align: center;
+    padding-block: 20px;
+}
+
+form input {
+    width: 250px;
+    height: 40px;
+}
+form input:focus {
+    outline: none;
+    border-color: rgb(57, 122, 244);
+    box-shadow: 0 0 10px blue;
+}
+
+form button{
+    padding: 15px;
+    padding-inline: 25px;
+    background-color: rgb(57, 122, 244);
+    color: white;
+    border-radius: 5px;
+    border: 1px solid;
+    margin-left: 10px;
+}
+
+
+.todo-list{
+    margin: 20px auto 0;
+    max-width: 400px;
+    /* background-color: #e0e0e0; */
+
+}
+
+.todo-list .todo-item{
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.todo-list .todo-item .btns{
+    display: flex;
+    gap: 10px;
+}
+
+
+.todo-list .todo-item .edit-btn, .todo-list .todo-item .delete-btn{
+    border: none;
+    color: white;
+    padding: 3px 10px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.todo-list .todo-item .edit-btn{
+    background-color: #28a745;
+}
+.todo-list .todo-item .delete-btn{
+    background-color: #dc3545;
+}
+
+
+
